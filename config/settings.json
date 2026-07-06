@@ -1,0 +1,48 @@
+{
+  "app_name": "Fusion AI Professional",
+  "version": "2.0.0-ide-engine",
+  "language": "pt-BR",
+  "mode": "online-free-first",
+  "fusion_erp_project_path": "projects/FusionERP",
+  "memory_file": "memory/memory.json",
+  "index_file": "memory/fusion_erp_index.json",
+  "search_index_file": "memory/fusion_erp_search_index.json",
+  "report_folder": "reports",
+  "llm_provider": "auto",
+  "provider_priority": [
+    "groq",
+    "gemini",
+    "openrouter"
+  ],
+  "gemini_model": "gemini-1.5-flash",
+  "groq_model": "llama-3.1-8b-instant",
+  "openrouter_model": "deepseek/deepseek-chat-v3-0324:free",
+  "ollama_base_url": "http://localhost:11434",
+  "ollama_model": "qwen2.5-coder:14b",
+  "safe_edit_mode": true,
+  "auto_backup_before_edit": true,
+  "scan_max_file_kb": 1024,
+  "scan_allowed_ext": [
+    ".html",
+    ".css",
+    ".js",
+    ".mjs",
+    ".json",
+    ".webmanifest",
+    ".txt",
+    ".md",
+    ".sql",
+    ".bat",
+    ".env",
+    ".example"
+  ],
+  "analysis_features": [
+    "architecture_map",
+    "route_map",
+    "module_report",
+    "impact_report",
+    "context_search"
+  ],
+  "context_max_chars": 5200,
+  "ide_engine_enabled": true
+}
